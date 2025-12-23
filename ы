@@ -1,0 +1,9 @@
+<form action=" class="footer-form">
+<p class="form-title">Ім'я</p>
+<input type="text" id="name" class="form-input">
+<p class="form-title">Електронна пошта</p>
+<input type="email" id="email" class="form-input">
+<p class="form-title">Телефон</p>
+<input type="tel" id="phone" class="form-input">
+<button class="footer-button">Підписатися</button>
+</form>
